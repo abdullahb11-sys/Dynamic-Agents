@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+PyPDF2
+pinecone
+sentence-transformers
+python-dotenv
+openai
+anthropic
+langchain
+langgraph
+langchain-openai
+langchain-anthropic
+pydantic
+psycopg2-binary
+sqlalchemy
